@@ -2,7 +2,7 @@
 ## Network Interface Outputs
 ##-----------------------------------------------------------------------------
 output "network_interface_id" {
-  value       = azurerm_network_interface.default[0].id
+  value       = try(azurerm_network_interface.default[0].id, null)
   description = "The ID of the Network Interface."
 }
 
@@ -118,7 +118,7 @@ output "vm_backup_policy_id" {
 ## IP Configuration Outputs
 ##-----------------------------------------------------------------------------
 output "ip_configuration_name" {
-  value       = azurerm_network_interface.default[0].ip_configuration[0].name
+  value       = try(azurerm_network_interface.default[0].ip_configuration[0].name, null)
   description = "The name of the IP Configuration."
 }
 
