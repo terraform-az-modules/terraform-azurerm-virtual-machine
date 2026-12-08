@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.4.1] - 2026-12-08
+### :bug: Bug Fixes
+- [`93141f7`](https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/commit/93141f771100ffab68ae035d386a711756dac549) - raise azurerm floor to 4.42.0 *(PR [#31](https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/pull/31) by [@tf-bot](https://github.com/tf-bot))*
+  - :arrow_lower_right: *fixes issue [#30](https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/issues/30) opened by [@tf-bot](https://github.com/tf-bot)*
+
+
 ## [v1.4.0] - 2026-10-13
 ### :sparkles: New Features
 - [`853e50f`](https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/commit/853e50fc844ed6e711ab06bd02619bb6644d0ca4) - additional network interfaces, marketplace agreement, custom_data *(PR [#29](https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/pull/29) by [@clouddrove-ci](https://github.com/clouddrove-ci))*
@@ -37,3 +43,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v1.2.0]: https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/compare/v1.1.2...v1.2.0
 [v1.3.0]: https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/compare/v1.2.0...v1.3.0
 [v1.4.0]: https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/compare/v1.3.0...v1.4.0
+[v1.4.1]: https://github.com/terraform-az-modules/terraform-azurerm-virtual-machine/compare/v1.4.0...v1.4.1
